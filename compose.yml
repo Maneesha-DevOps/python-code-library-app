@@ -1,7 +1,7 @@
 ---
 services:
   db:
-    image: gmaneesha/Dec-project:db
+    image: gmaneesha/dec-project:db
     deploy:
       replicas: 1
     ports:
@@ -10,7 +10,7 @@ services:
       - mynetwork
 
   auth_service:
-    image: gmaneesha/Dec-project:Authpage
+    image: gmaneesha/dec-project:authpage
     deploy:
       replicas: 1
     ports:
@@ -22,7 +22,7 @@ services:
     
 
   book_service:
-    image: gmaneesha/Dec-project:Bookpage
+    image: gmaneesha/dec-project:bookpage
     deploy:
       replicas: 1
     ports:
@@ -32,7 +32,7 @@ services:
     depends_on:
       - db
   borrow_service:
-    image: gmaneesha/Dec-project:Borrowpage
+    image: gmaneesha/dec-project:borrowpage
     deploy:
       replicas: 1
     ports:
