@@ -11,6 +11,8 @@ services:
 
   auth_service:
     image: gmaneesha/dec-project:authpage
+    environment:
+       DB_HOST: myapp_db
     deploy:
       replicas: 1
     ports:
